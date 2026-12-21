@@ -1,34 +1,16 @@
 {
     "name": "naffiq/telegram-channel-php",
-    "description": "Post to your telegram channel with ease!",
+    "description": "Publish messages and media to Telegram channels via the Bot API.",
     "type": "library",
-    "config": {
-        "platform": {
-            "php": "5.6"
-        }
-    },
+    "license": "MIT",
+    "authors": [{"name": "naffiq", "email": "abdu.galymzhan@gmail.com"}],
     "require": {
-        "longman/telegram-bot": "^0.47.1"
+        "php": "^8.2",
+        "guzzlehttp/guzzle": "^7.9"
     },
     "require-dev": {
-        "phpunit/phpunit": "5.7",
-        "vlucas/phpdotenv": "^2.4",
-        "codeclimate/php-test-reporter": "^0.4.4"
+        "phpunit/phpunit": "^11.5 || ^12.5 || ^13.0"
     },
-    "scripts": {
-        "test": "./vendor/bin/phpunit"
-    },
-    "license": "MIT",
-    "authors": [
-        {
-            "name": "naffiq",
-            "email": "abdu.galymzhan@gmail.com"
-        }
-    ],
-    "minimum-stability": "stable",
-    "autoload": {
-        "psr-4": {
-            "naffiq\\telegram\\channel\\": "src/"
-        }
-    }
+    "autoload": {"psr-4": {"naffiq\\telegram\\channel\\": "src/"}},
+    "scripts": {"test": "phpunit"}
 }
